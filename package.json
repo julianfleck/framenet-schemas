@@ -1,0 +1,17 @@
+{
+  "name": "framenet-schemas",
+  "version": "0.1.0",
+  "description": "FrameNet 1.7 JSON Schemas and TypeScript types. Unofficial. Not affiliated with or endorsed by the FrameNet project at ICSI Berkeley.",
+  "license": "(MIT AND CC-BY-4.0 AND CC-BY-3.0)",
+  "main": "./index.cjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.cjs" },
+    "./schemas.json": "./src/framenet_schemas/schemas-1.7.json",
+    "./manifest.json": "./src/framenet_schemas/manifest.json",
+    "./semantic-types.json": "./src/framenet_schemas/semantic-types-1.7.json"
+  },
+  "files": ["src/framenet_schemas/*.json", "index.d.ts", "index.cjs", "ATTRIBUTION.md", "LICENSE"],
+  "scripts": { "test": "node tests/roundtrip.cjs" },
+  "devDependencies": { "typescript": "5.9.3" }
+}

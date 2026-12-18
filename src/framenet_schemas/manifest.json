@@ -1,0 +1,14 @@
+{
+  "release": "1.7",
+  "source": "Berkeley FrameNet, International Computer Science Institute",
+  "archive_sha256": "22f6aad6fb799ba4dbed0440714e1118442ad7d7345351de37428581284f471c",
+  "upstream_license": "CC-BY-3.0",
+  "schema_license": "CC-BY-4.0",
+  "frames": 1221,
+  "checksums": {
+    "schemas-1.7.json": "6287864381332f0ecb2c8e136fce37ba19bd3133fa5346b80059442f89e8b282",
+    "semantic-types-1.7.json": "3f9916d2a463568620a2aa1bc68a2ae0370d9a4e5810e0b8560f1db7db62a932",
+    "models.py": "9b16935f0ea9971da27889d23dae01eb0eb2cf1eeee19637bd98f9a56d72dd13",
+    "index.d.ts": "8ff803dc9bd61d80c15bae0df6892670ba70f0ea778cbae1ef231389d15ed0bc"
+  }
+}

@@ -1,0 +1,7664 @@
+{
+ "Abandonment": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Abounding_with": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Absorb_heat": {
+  "Container": [
+   "a",
+   "b"
+  ]
+ },
+ "Abundance": {
+  "Collection": [
+   "a",
+   "b"
+  ]
+ },
+ "Abusing": {
+  "Abuser": [
+   "a",
+   "b"
+  ]
+ },
+ "Access_scenario": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Accompaniment": {
+  "Participant": [
+   "a",
+   "b"
+  ]
+ },
+ "Accomplishment": {
+  "Means": [
+   "a",
+   "b"
+  ]
+ },
+ "Accoutrements": {
+  "Wearer": [
+   "a",
+   "b"
+  ]
+ },
+ "Accuracy": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Achieving_first": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Active_substance": {
+  "Effect": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_abandoned_state": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_done_state": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_finish": {
+  "Depictive": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_ongoing": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_pause": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_paused_state": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_prepare": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_ready_state": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_resume": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_start": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Activity_stop": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Actually_occurring_entity": {
+  "Instance": [
+   "a",
+   "b"
+  ]
+ },
+ "Addiction": {
+  "Addict": [
+   "a",
+   "b"
+  ]
+ },
+ "Adding_up": {
+  "Result": [
+   "a",
+   "b"
+  ]
+ },
+ "Adducing": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Adjacency": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Adjusting": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Adopt_selection": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Aesthetics": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Affirm_or_deny": {
+  "Message": [
+   "a",
+   "b"
+  ],
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Age": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Aggregate": {
+  "Individuals": [
+   "a",
+   "b"
+  ]
+ },
+ "Aging": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Agree_or_refuse_to_act": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Agriculture": {
+  "Food": [
+   "a",
+   "b"
+  ]
+ },
+ "Aiming": {
+  "Instrument": [
+   "a",
+   "b"
+  ],
+  "Target_location": [
+   "a",
+   "b"
+  ]
+ },
+ "Alignment_image_schema": {
+  "Alignment_match": [
+   "a",
+   "b"
+  ]
+ },
+ "Alliance": {
+  "Alliance": [
+   "a",
+   "b"
+  ]
+ },
+ "Alternatives": {
+  "Situation": [
+   "a",
+   "b"
+  ]
+ },
+ "Alternativity": {
+  "Profiled_alternative": [
+   "a",
+   "b"
+  ]
+ },
+ "Amalgamation": {
+  "Parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Amassing": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Ambient_temperature": {
+  "Weather": [
+   "a",
+   "b"
+  ]
+ },
+ "Ammunition": {
+  "Ammunition": [
+   "a",
+   "b"
+  ]
+ },
+ "Amounting_to": {
+  "Attribute": [
+   "a",
+   "b"
+  ]
+ },
+ "Animals": {
+  "Animal": [
+   "a",
+   "b"
+  ]
+ },
+ "Annoyance": {
+  "State": [
+   "a",
+   "b"
+  ],
+  "Stimulus": [
+   "a",
+   "b"
+  ]
+ },
+ "Appeal": {
+  "Convict": [
+   "a",
+   "b"
+  ]
+ },
+ "Appellations": {
+  "Name": [
+   "a",
+   "b"
+  ]
+ },
+ "Apply_heat": {
+  "Heating_instrument": [
+   "a",
+   "b"
+  ]
+ },
+ "Appointing": {
+  "Body": [
+   "a",
+   "b"
+  ]
+ },
+ "Architectural_part": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Arithmetic": {
+  "Term1": [
+   "a",
+   "b"
+  ]
+ },
+ "Arithmetic_commutative": {
+  "Terms": [
+   "a",
+   "b"
+  ]
+ },
+ "Arithmetic_non-commutative": {
+  "Term_1": [
+   "a",
+   "b"
+  ],
+  "Term_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Armor": {
+  "Armor": [
+   "a",
+   "b"
+  ]
+ },
+ "Arraignment": {
+  "Defendant": [
+   "a",
+   "b"
+  ]
+ },
+ "Arranging": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Arrest": {
+  "Charges": [
+   "a",
+   "b"
+  ]
+ },
+ "Arriving": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Arson": {
+  "Degree": [
+   "a",
+   "b"
+  ]
+ },
+ "Artifact": {
+  "Artifact": [
+   "a",
+   "b"
+  ]
+ },
+ "Artifact_subpart": {
+  "Component": [
+   "a",
+   "b"
+  ]
+ },
+ "Artificiality": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Artistic_style": {
+  "Artwork": [
+   "a",
+   "b"
+  ]
+ },
+ "Assemble": {
+  "Group": [
+   "a",
+   "b"
+  ]
+ },
+ "Assessing": {
+  "Feature": [
+   "a",
+   "b"
+  ],
+  "Method": [
+   "a",
+   "b"
+  ]
+ },
+ "Assigned_location": {
+  "Station": [
+   "a",
+   "b"
+  ]
+ },
+ "Assistance": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Asymmetric_reciprocality": {
+  "Protagonist_1": [
+   "a",
+   "b"
+  ],
+  "Protagonist_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Atonement": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attaching": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attack": {
+  "Victim": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempt": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempt_action_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempt_distant_interaction_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempt_means": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempt_obtain_food_scenario": {
+  "Seeker": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempt_obtain_mineral_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempt_suasion": {
+  "Content": [
+   "a",
+   "b"
+  ],
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Attempting_and_resolving_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attending": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Attention": {
+  "Perceiver": [
+   "a",
+   "b"
+  ]
+ },
+ "Attention_getting": {
+  "Address_term": [
+   "a",
+   "b"
+  ]
+ },
+ "Attitude_description": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Attributed_information": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Attributes": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Authority": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Avoiding": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Awareness": {
+  "Cognizer": [
+   "a",
+   "b"
+  ],
+  "Content": [
+   "a",
+   "b"
+  ]
+ },
+ "Awareness_situation": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Awareness_status": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Bail_decision": {
+  "Accused": [
+   "a",
+   "b"
+  ]
+ },
+ "Basis_for_attribute": {
+  "Trajector": [
+   "a",
+   "b"
+  ]
+ },
+ "Be_in_agreement_on_action": {
+  "Party_1": [
+   "a",
+   "b"
+  ],
+  "Party_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Be_in_agreement_on_assessment": {
+  "Opinion": [
+   "a",
+   "b"
+  ]
+ },
+ "Be_on_alert": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Be_subset_of": {
+  "Total": [
+   "a",
+   "b"
+  ]
+ },
+ "Be_translation_equivalent": {
+  "Source_symbol": [
+   "a",
+   "b"
+  ]
+ },
+ "Bearing_arms": {
+  "Degree": [
+   "a",
+   "b"
+  ]
+ },
+ "Beat_opponent": {
+  "Winner": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_a_member": {
+  "New_member": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_attached": {
+  "Goal": [
+   "a",
+   "b"
+  ],
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_aware": {
+  "Instrument": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_detached": {
+  "Items": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_dry": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_separated": {
+  "Whole": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_silent": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Becoming_visible": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Behind_the_scenes": {
+  "Artist": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_active": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_at_risk": {
+  "Harmful_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_attached": {
+  "Connector": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_awake": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_born": {
+  "Child": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_contained_within": {
+  "Profiled_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_detached": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_dry": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_employed": {
+  "Place_of_employment": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_in_captivity": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_in_category": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_in_control": {
+  "Controlling_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_in_effect": {
+  "Binding_principle": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_in_operation": {
+  "Device": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_incarcerated": {
+  "Prisoner": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_included": {
+  "Whole": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_located": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_named": {
+  "Name": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_necessary": {
+  "Dependent": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_obligated": {
+  "Responsible_party": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_obligatory": {
+  "Condition": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_operational": {
+  "Object": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_pregnant": {
+  "Mother": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_questionable": {
+  "Social_actor": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_relevant": {
+  "Phenomenon": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_rotted": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_up_to_it": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Being_wet": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Besieging": {
+  "Assailant": [
+   "a",
+   "b"
+  ]
+ },
+ "Beyond_compare": {
+  "Variable": [
+   "a",
+   "b"
+  ]
+ },
+ "Billing": {
+  "Debtor": [
+   "a",
+   "b"
+  ]
+ },
+ "Biological_area": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Biological_classification": {
+  "Subtype": [
+   "a",
+   "b"
+  ]
+ },
+ "Biological_entity": {
+  "Organism": [
+   "a",
+   "b"
+  ]
+ },
+ "Biological_mechanisms": {
+  "Trigger": [
+   "a",
+   "b"
+  ]
+ },
+ "Biological_urge": {
+  "Expressor": [
+   "a",
+   "b"
+  ]
+ },
+ "Birth_scenario": {
+  "Offspring": [
+   "a",
+   "b"
+  ]
+ },
+ "Board_vehicle": {
+  "Traveller": [
+   "a",
+   "b"
+  ]
+ },
+ "Body_decoration": {
+  "Body_location": [
+   "a",
+   "b"
+  ]
+ },
+ "Body_description_holistic": {
+  "Degree": [
+   "a",
+   "b"
+  ]
+ },
+ "Body_description_part": {
+  "Individual": [
+   "a",
+   "b"
+  ]
+ },
+ "Body_mark": {
+  "Attachment": [
+   "a",
+   "b"
+  ]
+ },
+ "Body_movement": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Body_parts": {
+  "Possessor": [
+   "a",
+   "b"
+  ]
+ },
+ "Bond_maturation": {
+  "Financial_instrument": [
+   "a",
+   "b"
+  ]
+ },
+ "Borrowing": {
+  "Borrower": [
+   "a",
+   "b"
+  ]
+ },
+ "Boundary": {
+  "Boundary": [
+   "a",
+   "b"
+  ]
+ },
+ "Bounded_entity": {
+  "Bounded_area": [
+   "a",
+   "b"
+  ]
+ },
+ "Bounded_region": {
+  "Interior": [
+   "a",
+   "b"
+  ]
+ },
+ "Bragging": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Message": [
+   "a",
+   "b"
+  ]
+ },
+ "Breaking_apart": {
+  "Whole": [
+   "a",
+   "b"
+  ]
+ },
+ "Breaking_off": {
+  "Subpart": [
+   "a",
+   "b"
+  ]
+ },
+ "Breaking_out_captive": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Breathing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Bringing": {
+  "Agent": [
+   "a",
+   "b"
+  ],
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Building": {
+  "Created_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Building_subparts": {
+  "Building_part": [
+   "a",
+   "b"
+  ]
+ },
+ "Buildings": {
+  "Creator": [
+   "a",
+   "b"
+  ]
+ },
+ "Bungling": {
+  "Area": [
+   "a",
+   "b"
+  ]
+ },
+ "Burying": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Business_closure": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Businesses": {
+  "Product": [
+   "a",
+   "b"
+  ]
+ },
+ "Cache": {
+  "Cache": [
+   "a",
+   "b"
+  ]
+ },
+ "Calendric_unit": {
+  "Whole": [
+   "a",
+   "b"
+  ]
+ },
+ "Candidness": {
+  "Medium": [
+   "a",
+   "b"
+  ],
+  "Message": [
+   "a",
+   "b"
+  ]
+ },
+ "Capability": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Capacity": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Capital_stock": {
+  "Stock": [
+   "a",
+   "b"
+  ]
+ },
+ "Cardinal_numbers": {
+  "Number": [
+   "a",
+   "b"
+  ]
+ },
+ "Carry_goods": {
+  "Distributor": [
+   "a",
+   "b"
+  ]
+ },
+ "Catastrophe": {
+  "Undesirable_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Catching_fire": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Categorization": {
+  "Criteria": [
+   "a",
+   "b"
+  ]
+ },
+ "Causation": {
+  "Affected": [
+   "a",
+   "b"
+  ],
+  "Cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Causation_scenario": {
+  "Cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_bodily_experience": {
+  "Cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_change": {
+  "Attribute": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_change_of_consistency": {
+  "Circumstances": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_change_of_phase": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_change_of_position_on_a_scale": {
+  "Attribute": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_change_of_strength": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_emotion": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_expansion": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_fluidic_motion": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_harm": {
+  "Agent": [
+   "a",
+   "b"
+  ],
+  "Victim": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_impact": {
+  "Impactee": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_motion": {
+  "Initial_state": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_proliferation_in_number": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_temperature_change": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_amalgamate": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_be_dry": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_be_included": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_be_sharp": {
+  "Means": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_be_wet": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_burn": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_continue": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_end": {
+  "Cause": [
+   "a",
+   "b"
+  ],
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_experience": {
+  "Means": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_fragment": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_land": {
+  "Vehicle": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_make_noise": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_make_progress": {
+  "Project": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_move_in_place": {
+  "Bodypart_of_agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_perceive": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_resume": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_rot": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_start": {
+  "Cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Cause_to_wake": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Ceasing_to_be": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Certainty": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_accessibility": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_direction": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_event_duration": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_event_time": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_of_consistency": {
+  "Result": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_of_leadership": {
+  "Function": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_of_phase": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_of_phase_scenario": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_of_quantity_of_possession": {
+  "Owner": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_of_temperature": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_operational_state": {
+  "Device": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_position_on_a_scale": {
+  "Value_range": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_post-state": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_posture": {
+  "Manner": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_resistance": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Change_tool": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Chaos": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Chatting": {
+  "Interlocutors": [
+   "a",
+   "b"
+  ]
+ },
+ "Chemical-sense_description": {
+  "Sensory_attribute": [
+   "a",
+   "b"
+  ]
+ },
+ "Chemical_potency": {
+  "Chemical_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Choosing": {
+  "Possibilities": [
+   "a",
+   "b"
+  ]
+ },
+ "Circumscribed_existence": {
+  "Circumstances": [
+   "a",
+   "b"
+  ]
+ },
+ "Citing": {
+  "Defendant": [
+   "a",
+   "b"
+  ]
+ },
+ "Claim_ownership": {
+  "Claimant": [
+   "a",
+   "b"
+  ]
+ },
+ "Clemency": {
+  "Offender": [
+   "a",
+   "b"
+  ]
+ },
+ "Closure": {
+  "Container_portal": [
+   "a",
+   "b"
+  ]
+ },
+ "Clothing": {
+  "Garment": [
+   "a",
+   "b"
+  ]
+ },
+ "Clothing_parts": {
+  "Clothing": [
+   "a",
+   "b"
+  ]
+ },
+ "Co-association": {
+  "Participant1": [
+   "a",
+   "b"
+  ]
+ },
+ "Cogitation": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Cognitive_connection": {
+  "Concept_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Cognitive_impact": {
+  "Phenomenon": [
+   "a",
+   "b"
+  ]
+ },
+ "Coincidence": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Collaboration": {
+  "Partner_1": [
+   "a",
+   "b"
+  ],
+  "Partner_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Collocation_image_schema": {
+  "Profiled_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Colonization": {
+  "Colonists": [
+   "a",
+   "b"
+  ]
+ },
+ "Color": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Color_qualities": {
+  "Described_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Come_down_with": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Come_into_effect": {
+  "Binding_principle": [
+   "a",
+   "b"
+  ]
+ },
+ "Come_together": {
+  "Individuals": [
+   "a",
+   "b"
+  ]
+ },
+ "Coming_to_be": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Coming_to_believe": {
+  "Cognizer": [
+   "a",
+   "b"
+  ],
+  "Content": [
+   "a",
+   "b"
+  ]
+ },
+ "Coming_up_with": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Commemorative": {
+  "Honored_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Commerce_buy": {
+  "Buyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Commerce_collect": {
+  "Rate": [
+   "a",
+   "b"
+  ]
+ },
+ "Commerce_goods-transfer": {
+  "Buyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Commerce_money-transfer": {
+  "Buyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Commerce_pay": {
+  "Rate": [
+   "a",
+   "b"
+  ]
+ },
+ "Commerce_scenario": {
+  "Buyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Commerce_sell": {
+  "Buyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Commercial_transaction": {
+  "Buyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Commitment": {
+  "Medium": [
+   "a",
+   "b"
+  ],
+  "Message": [
+   "a",
+   "b"
+  ]
+ },
+ "Committing_crime": {
+  "Perpetrator": [
+   "a",
+   "b"
+  ]
+ },
+ "Commonality": {
+  "Entities": [
+   "a",
+   "b"
+  ]
+ },
+ "Communicate_categorization": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Communication": {
+  "Communicator": [
+   "a",
+   "b"
+  ],
+  "Message": [
+   "a",
+   "b"
+  ]
+ },
+ "Communication_manner": {
+  "Message": [
+   "a",
+   "b"
+  ]
+ },
+ "Communication_means": {
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Communication_noise": {
+  "Speaker": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Communication_response": {
+  "Message": [
+   "a",
+   "b"
+  ]
+ },
+ "Commutation": {
+  "Offender": [
+   "a",
+   "b"
+  ]
+ },
+ "Commutative_process": {
+  "Term1": [
+   "a",
+   "b"
+  ]
+ },
+ "Commutative_statement": {
+  "Result": [
+   "a",
+   "b"
+  ]
+ },
+ "Compatibility": {
+  "Item_1": [
+   "a",
+   "b"
+  ],
+  "Item_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Competition": {
+  "Participant_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Complaining": {
+  "Complaint": [
+   "a",
+   "b"
+  ],
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Completeness": {
+  "Degree": [
+   "a",
+   "b"
+  ]
+ },
+ "Compliance": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Concessive": {
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Condition_symptom_relation": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Conditional_occurrence": {
+  "Profiled_possibility": [
+   "a",
+   "b"
+  ]
+ },
+ "Conditional_scenario": {
+  "Profiled_possibility": [
+   "a",
+   "b"
+  ]
+ },
+ "Conduct": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Conferring_benefit": {
+  "Benefactor": [
+   "a",
+   "b"
+  ]
+ },
+ "Confronting_problem": {
+  "Issue": [
+   "a",
+   "b"
+  ]
+ },
+ "Connecting_architecture": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Connectors": {
+  "Connector": [
+   "a",
+   "b"
+  ]
+ },
+ "Conquering": {
+  "Conqueror": [
+   "a",
+   "b"
+  ]
+ },
+ "Contact_image_schema": {
+  "Profiled_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Contacting": {
+  "Addressee": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Container_focused_placing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Container_focused_removing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Containers": {
+  "Container": [
+   "a",
+   "b"
+  ]
+ },
+ "Containing": {
+  "Container": [
+   "a",
+   "b"
+  ]
+ },
+ "Containment_scenario": {
+  "Container": [
+   "a",
+   "b"
+  ]
+ },
+ "Contingency": {
+  "Outcome": [
+   "a",
+   "b"
+  ]
+ },
+ "Continued_state_of_affairs": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Contrary_circumstances": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Contrition": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Control": {
+  "Controlling_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Controller_object": {
+  "Control": [
+   "a",
+   "b"
+  ]
+ },
+ "Convey_importance": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Convoy": {
+  "Support": [
+   "a",
+   "b"
+  ]
+ },
+ "Cooking_creation": {
+  "Cook": [
+   "a",
+   "b"
+  ]
+ },
+ "Corporal_punishment": {
+  "Reason": [
+   "a",
+   "b"
+  ]
+ },
+ "Correctness": {
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Corroding": {
+  "Initial_state": [
+   "a",
+   "b"
+  ]
+ },
+ "Corroding_caused": {
+  "Degree": [
+   "a",
+   "b"
+  ]
+ },
+ "Cotheme": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Counterattack": {
+  "Victim": [
+   "a",
+   "b"
+  ]
+ },
+ "Court_examination": {
+  "Questioner": [
+   "a",
+   "b"
+  ]
+ },
+ "Craft": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Create_physical_artwork": {
+  "Creator": [
+   "a",
+   "b"
+  ]
+ },
+ "Create_representation": {
+  "Representation": [
+   "a",
+   "b"
+  ]
+ },
+ "Creating": {
+  "Components": [
+   "a",
+   "b"
+  ]
+ },
+ "Crime_scenario": {
+  "Suspect": [
+   "a",
+   "b"
+  ]
+ },
+ "Criminal_investigation": {
+  "Investigator": [
+   "a",
+   "b"
+  ]
+ },
+ "Criminal_process": {
+  "Court": [
+   "a",
+   "b"
+  ]
+ },
+ "Cure": {
+  "Body_part": [
+   "a",
+   "b"
+  ],
+  "Healer": [
+   "a",
+   "b"
+  ]
+ },
+ "Custom": {
+  "Behavior": [
+   "a",
+   "b"
+  ]
+ },
+ "Cutting": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Cycle_of_existence_scenario": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Cycle_of_life_and_death": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Damaging": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Daring": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Dead_or_alive": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Death": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Deception_end": {
+  "Victim": [
+   "a",
+   "b"
+  ]
+ },
+ "Deception_scenario": {
+  "Victim": [
+   "a",
+   "b"
+  ]
+ },
+ "Deception_success": {
+  "Deceiver": [
+   "a",
+   "b"
+  ]
+ },
+ "Deciding": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Defending": {
+  "Defender": [
+   "a",
+   "b"
+  ]
+ },
+ "Degree": {
+  "Gradable_attribute": [
+   "a",
+   "b"
+  ]
+ },
+ "Degree_of_processing": {
+  "Alterant": [
+   "a",
+   "b"
+  ]
+ },
+ "Delimitation_of_diversity": {
+  "Limit2": [
+   "a",
+   "b"
+  ]
+ },
+ "Delimited_state_scenario": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Delivery": {
+  "Deliverer": [
+   "a",
+   "b"
+  ]
+ },
+ "Deny_or_grant_permission": {
+  "Authority": [
+   "a",
+   "b"
+  ]
+ },
+ "Departing": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Deserving": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Desirability": {
+  "Parameter": [
+   "a",
+   "b"
+  ]
+ },
+ "Desirable_event": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Desiring": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Destiny": {
+  "Role": [
+   "a",
+   "b"
+  ]
+ },
+ "Destroying": {
+  "Destroyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Detaching": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Detaining": {
+  "Authorities": [
+   "a",
+   "b"
+  ]
+ },
+ "Detonate_explosive": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Differentiation": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Difficulty": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Dimension": {
+  "Dimension": [
+   "a",
+   "b"
+  ]
+ },
+ "Direction": {
+  "Landmark": [
+   "a",
+   "b"
+  ]
+ },
+ "Directional_locative_relation": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Disaster_scenario": {
+  "Responder": [
+   "a",
+   "b"
+  ]
+ },
+ "Discussion": {
+  "Interlocutor_1": [
+   "a",
+   "b"
+  ],
+  "Interlocutor_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Disembarking": {
+  "Traveller": [
+   "a",
+   "b"
+  ]
+ },
+ "Disgraceful_situation": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Dispersal": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Distant_operated_IED": {
+  "Bomb": [
+   "a",
+   "b"
+  ]
+ },
+ "Distinctiveness": {
+  "Feature": [
+   "a",
+   "b"
+  ]
+ },
+ "Distributed_abundance": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Distributed_position": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Diversity": {
+  "Group": [
+   "a",
+   "b"
+  ]
+ },
+ "Documents": {
+  "Bearer": [
+   "a",
+   "b"
+  ]
+ },
+ "Dodging": {
+  "Dodger": [
+   "a",
+   "b"
+  ]
+ },
+ "Domain": {
+  "Predicate": [
+   "a",
+   "b"
+  ]
+ },
+ "Dominate_competitor": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Dominate_situation": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Domination": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Dough_rising": {
+  "Dough": [
+   "a",
+   "b"
+  ]
+ },
+ "Downing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Dressing": {
+  "Wearer": [
+   "a",
+   "b"
+  ]
+ },
+ "Drop_in_on": {
+  "Host": [
+   "a",
+   "b"
+  ]
+ },
+ "Dunking": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Duplication": {
+  "Original": [
+   "a",
+   "b"
+  ]
+ },
+ "Duration_description": {
+  "Eventuality": [
+   "a",
+   "b"
+  ]
+ },
+ "Duration_relation": {
+  "Eventuality": [
+   "a",
+   "b"
+  ]
+ },
+ "Duration_scenario": {
+  "Period": [
+   "a",
+   "b"
+  ]
+ },
+ "Dying": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Dynamic_situation_scenario": {
+  "Time": [
+   "a",
+   "b"
+  ]
+ },
+ "Dynamism": {
+  "Exerter": [
+   "a",
+   "b"
+  ]
+ },
+ "Earnings_and_losses": {
+  "Buyer": [
+   "a",
+   "b"
+  ]
+ },
+ "Eclipse": {
+  "Obstruction": [
+   "a",
+   "b"
+  ]
+ },
+ "Economy": {
+  "Political_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Education_teaching": {
+  "Course": [
+   "a",
+   "b"
+  ],
+  "Precept": [
+   "a",
+   "b"
+  ]
+ },
+ "Electricity": {
+  "Electricity": [
+   "a",
+   "b"
+  ]
+ },
+ "Elusive_goal": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Emanating": {
+  "Area": [
+   "a",
+   "b"
+  ]
+ },
+ "Emergency": {
+  "Undesirable_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Emergency_fire": {
+  "Fire": [
+   "a",
+   "b"
+  ]
+ },
+ "Emitting": {
+  "Manner": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotion_active": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotion_directed": {
+  "State": [
+   "a",
+   "b"
+  ],
+  "Stimulus": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotion_heat": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotions": {
+  "Experiencer": [
+   "a",
+   "b"
+  ],
+  "Stimulus": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotions_by_possibility": {
+  "Experiencer": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotions_by_stimulus": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Stimulus": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotions_of_mental_activity": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Emotions_success_or_failure": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Emphasizing": {
+  "Action": [
+   "a",
+   "b"
+  ]
+ },
+ "Employee_scenario": {
+  "Compensation": [
+   "a",
+   "b"
+  ]
+ },
+ "Employer_scenario": {
+  "Compensation": [
+   "a",
+   "b"
+  ]
+ },
+ "Employing": {
+  "Field": [
+   "a",
+   "b"
+  ]
+ },
+ "Employment_continue": {
+  "Employee": [
+   "a",
+   "b"
+  ]
+ },
+ "Employment_end": {
+  "Position": [
+   "a",
+   "b"
+  ]
+ },
+ "Employment_scenario": {
+  "Compensation": [
+   "a",
+   "b"
+  ]
+ },
+ "Employment_start": {
+  "Employee": [
+   "a",
+   "b"
+  ]
+ },
+ "Emptying": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Encoding": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Encounter": {
+  "Group": [
+   "a",
+   "b"
+  ]
+ },
+ "Endangering": {
+  "Endangering_act": [
+   "a",
+   "b"
+  ]
+ },
+ "Endeavor_failure": {
+  "Endeavor": [
+   "a",
+   "b"
+  ]
+ },
+ "Enforcing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Entering_of_plea": {
+  "Judge": [
+   "a",
+   "b"
+  ]
+ },
+ "Entity": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Entourage": {
+  "Individuals": [
+   "a",
+   "b"
+  ]
+ },
+ "Erasing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Escaping": {
+  "Escapee": [
+   "a",
+   "b"
+  ]
+ },
+ "Estimated_value": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Estimating": {
+  "Question": [
+   "a",
+   "b"
+  ],
+  "Value": [
+   "a",
+   "b"
+  ]
+ },
+ "Evading": {
+  "Area": [
+   "a",
+   "b"
+  ]
+ },
+ "Evaluative_comparison": {
+  "Profiled_item": [
+   "a",
+   "b"
+  ],
+  "Standard_item": [
+   "a",
+   "b"
+  ]
+ },
+ "Event": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Event_endstate": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Event_initial_state": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Event_instance": {
+  "Instance": [
+   "a",
+   "b"
+  ]
+ },
+ "Eventive_affecting": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Eventive_cognizer_affecting": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Evidence": {
+  "Support": [
+   "a",
+   "b"
+  ]
+ },
+ "Evoking": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Examination": {
+  "Examination": [
+   "a",
+   "b"
+  ],
+  "Knowledge": [
+   "a",
+   "b"
+  ]
+ },
+ "Exchange": {
+  "Exchanger_1": [
+   "a",
+   "b"
+  ],
+  "Exchanger_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Exchange_currency": {
+  "Money_owner": [
+   "a",
+   "b"
+  ]
+ },
+ "Exclude_member": {
+  "Member": [
+   "a",
+   "b"
+  ]
+ },
+ "Excreting": {
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Execute_plan": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Execution": {
+  "Executioner": [
+   "a",
+   "b"
+  ]
+ },
+ "Exemplar": {
+  "Instance": [
+   "a",
+   "b"
+  ]
+ },
+ "Exemplariness": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Exercising": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Existence": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Expansion": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Expectation": {
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Expected_location_of_person": {
+  "Location": [
+   "a",
+   "b"
+  ]
+ },
+ "Expend_resource": {
+  "Resource": [
+   "a",
+   "b"
+  ]
+ },
+ "Expensiveness": {
+  "Goods": [
+   "a",
+   "b"
+  ]
+ },
+ "Experience_bodily_harm": {
+  "Body_part": [
+   "a",
+   "b"
+  ]
+ },
+ "Experiencer_focus": {
+  "Event": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Experiencer_obj": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Experimentation": {
+  "Subjects": [
+   "a",
+   "b"
+  ]
+ },
+ "Expertise": {
+  "Protagonist": [
+   "a",
+   "b"
+  ],
+  "Role": [
+   "a",
+   "b"
+  ]
+ },
+ "Explaining_the_facts": {
+  "Fact": [
+   "a",
+   "b"
+  ]
+ },
+ "Explosion": {
+  "Explosive": [
+   "a",
+   "b"
+  ]
+ },
+ "Exporting": {
+  "Exporter": [
+   "a",
+   "b"
+  ]
+ },
+ "Expressing_publicly": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Extradition": {
+  "Authorities": [
+   "a",
+   "b"
+  ]
+ },
+ "Extreme_point": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Extreme_value": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Facial_expression": {
+  "Manner": [
+   "a",
+   "b"
+  ]
+ },
+ "Fairness_evaluation": {
+  "Actor": [
+   "a",
+   "b"
+  ]
+ },
+ "Fall_asleep": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Fall_for": {
+  "Victim": [
+   "a",
+   "b"
+  ]
+ },
+ "Fame": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Familiarity": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Fastener": {
+  "Container": [
+   "a",
+   "b"
+  ]
+ },
+ "Fear": {
+  "Experiencer": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Feeling": {
+  "Emotional_state": [
+   "a",
+   "b"
+  ]
+ },
+ "Feigning": {
+  "Original": [
+   "a",
+   "b"
+  ]
+ },
+ "Fields": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Fighting_activity": {
+  "Combatants": [
+   "a",
+   "b"
+  ]
+ },
+ "Filling": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Fining": {
+  "Reason": [
+   "a",
+   "b"
+  ]
+ },
+ "Finish_competition": {
+  "Competitor": [
+   "a",
+   "b"
+  ]
+ },
+ "Finish_game": {
+  "Game": [
+   "a",
+   "b"
+  ]
+ },
+ "Fire_break": {
+  "Fire_break": [
+   "a",
+   "b"
+  ]
+ },
+ "Fire_burning": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Fire_emergency_scenario": {
+  "Fire": [
+   "a",
+   "b"
+  ]
+ },
+ "Fire_end_scenario": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Fire_going_out": {
+  "Depictive": [
+   "a",
+   "b"
+  ]
+ },
+ "Fire_stopping_scenario": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Firefighting": {
+  "Fire": [
+   "a",
+   "b"
+  ]
+ },
+ "Firing": {
+  "Task": [
+   "a",
+   "b"
+  ]
+ },
+ "Firing_point": {
+  "Firing_point": [
+   "a",
+   "b"
+  ]
+ },
+ "First_experience": {
+  "Experience": [
+   "a",
+   "b"
+  ]
+ },
+ "First_rank": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Fleeing": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Fluidic_motion": {
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Food": {
+  "Descriptor": [
+   "a",
+   "b"
+  ]
+ },
+ "Food_gathering": {
+  "Gatherer": [
+   "a",
+   "b"
+  ]
+ },
+ "Foreign_or_domestic_country": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Forging": {
+  "Standard": [
+   "a",
+   "b"
+  ]
+ },
+ "Forgiveness": {
+  "Judge": [
+   "a",
+   "b"
+  ]
+ },
+ "Forgoing": {
+  "Forgoer": [
+   "a",
+   "b"
+  ]
+ },
+ "Forming_relationships": {
+  "Partner_1": [
+   "a",
+   "b"
+  ],
+  "Partner_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Fragmentation_scenario": {
+  "Whole": [
+   "a",
+   "b"
+  ]
+ },
+ "Freeing_from_confinement": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Frequency": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Friction": {
+  "Static_object": [
+   "a",
+   "b"
+  ],
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Friendly_or_hostile": {
+  "Side_1": [
+   "a",
+   "b"
+  ],
+  "Side_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Front_for": {
+  "Front": [
+   "a",
+   "b"
+  ]
+ },
+ "Frugality": {
+  "Behavior": [
+   "a",
+   "b"
+  ]
+ },
+ "Fugitive": {
+  "Fugitive": [
+   "a",
+   "b"
+  ]
+ },
+ "Fullness": {
+  "Container": [
+   "a",
+   "b"
+  ]
+ },
+ "Function": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Funding": {
+  "Supplier": [
+   "a",
+   "b"
+  ]
+ },
+ "Gathering_up": {
+  "Individuals": [
+   "a",
+   "b"
+  ]
+ },
+ "Gesture": {
+  "Communicator": [
+   "a",
+   "b"
+  ],
+  "Indicated_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Get_a_job": {
+  "Position": [
+   "a",
+   "b"
+  ]
+ },
+ "Getting": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Getting_scenario": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Getting_triggered": {
+  "System": [
+   "a",
+   "b"
+  ]
+ },
+ "Getting_underway": {
+  "Self_mover": [
+   "a",
+   "b"
+  ]
+ },
+ "Getting_up": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Getting_vehicle_underway": {
+  "Driver": [
+   "a",
+   "b"
+  ]
+ },
+ "Give_impression": {
+  "Appraisal": [
+   "a",
+   "b"
+  ]
+ },
+ "Giving": {
+  "Donor": [
+   "a",
+   "b"
+  ]
+ },
+ "Giving_birth": {
+  "Father": [
+   "a",
+   "b"
+  ]
+ },
+ "Giving_in": {
+  "Force": [
+   "a",
+   "b"
+  ]
+ },
+ "Giving_scenario": {
+  "Donor": [
+   "a",
+   "b"
+  ]
+ },
+ "Gizmo": {
+  "Use": [
+   "a",
+   "b"
+  ]
+ },
+ "Go_into_shape": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Goal": {
+  "Landmark": [
+   "a",
+   "b"
+  ]
+ },
+ "Going_back_on_a_commitment": {
+  "Affected_party": [
+   "a",
+   "b"
+  ]
+ },
+ "Government_institution": {
+  "Institution": [
+   "a",
+   "b"
+  ]
+ },
+ "Gradable_artistic_quality": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Gradable_attributes": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Gradable_proximity": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Graph_shape": {
+  "Shape": [
+   "a",
+   "b"
+  ]
+ },
+ "Grasp": {
+  "Faculty": [
+   "a",
+   "b"
+  ]
+ },
+ "Grinding": {
+  "Grinding_cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Grooming": {
+  "Body_part": [
+   "a",
+   "b"
+  ]
+ },
+ "Ground_up": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Growing_food": {
+  "Grower": [
+   "a",
+   "b"
+  ]
+ },
+ "Guest_and_host": {
+  "Host_location": [
+   "a",
+   "b"
+  ]
+ },
+ "Guilt_or_innocence": {
+  "Accused": [
+   "a",
+   "b"
+  ]
+ },
+ "Gusto": {
+  "Person": [
+   "a",
+   "b"
+  ]
+ },
+ "Hair_configuration": {
+  "Hair_property": [
+   "a",
+   "b"
+  ]
+ },
+ "Halt": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Have_as_requirement": {
+  "Dependent": [
+   "a",
+   "b"
+  ]
+ },
+ "Have_as_translation_equivalent": {
+  "Source_symbol": [
+   "a",
+   "b"
+  ]
+ },
+ "Have_associated": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Have_visitor_over": {
+  "Host": [
+   "a",
+   "b"
+  ]
+ },
+ "Having_commercial_agreement": {
+  "Party_1": [
+   "a",
+   "b"
+  ],
+  "Party_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Having_or_lacking_access": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Health_response": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Hearsay": {
+  "Message": [
+   "a",
+   "b"
+  ]
+ },
+ "Heat_potential": {
+  "Insulator": [
+   "a",
+   "b"
+  ]
+ },
+ "Hedging": {
+  "Hedged_content": [
+   "a",
+   "b"
+  ]
+ },
+ "Heralding": {
+  "Communicator": [
+   "a",
+   "b"
+  ]
+ },
+ "Hiding_objects": {
+  "Obstruction": [
+   "a",
+   "b"
+  ]
+ },
+ "Hindering": {
+  "Action": [
+   "a",
+   "b"
+  ]
+ },
+ "Hiring": {
+  "Position": [
+   "a",
+   "b"
+  ]
+ },
+ "Historic_event": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "History": {
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "History_scenario": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Hit_or_miss": {
+  "Agent": [
+   "a",
+   "b"
+  ],
+  "Target": [
+   "a",
+   "b"
+  ]
+ },
+ "Hit_target": {
+  "Target": [
+   "a",
+   "b"
+  ]
+ },
+ "Holding_off_on": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Hospitality": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Guest": [
+   "a",
+   "b"
+  ]
+ },
+ "Hostile_encounter": {
+  "Issue": [
+   "a",
+   "b"
+  ]
+ },
+ "Hunting": {
+  "Hunter": [
+   "a",
+   "b"
+  ]
+ },
+ "Hunting_scenario": {
+  "Hunter": [
+   "a",
+   "b"
+  ]
+ },
+ "Hunting_success_or_failure": {
+  "Hunter": [
+   "a",
+   "b"
+  ]
+ },
+ "Identicality": {
+  "Type": [
+   "a",
+   "b"
+  ]
+ },
+ "Identity": {
+  "Instance": [
+   "a",
+   "b"
+  ]
+ },
+ "Identity_scenario": {
+  "Type": [
+   "a",
+   "b"
+  ]
+ },
+ "Idiosyncrasy": {
+  "Idiosyncrasy": [
+   "a",
+   "b"
+  ]
+ },
+ "Image_schema": {
+  "Profiled_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Imitating": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Immobilization": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Impact": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Import_export_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Importance": {
+  "Field": [
+   "a",
+   "b"
+  ]
+ },
+ "Importing": {
+  "Importer": [
+   "a",
+   "b"
+  ]
+ },
+ "Imposing_obligation": {
+  "Situation": [
+   "a",
+   "b"
+  ]
+ },
+ "Impression": {
+  "Figure": [
+   "a",
+   "b"
+  ]
+ },
+ "Imprisonment": {
+  "Prisoner": [
+   "a",
+   "b"
+  ]
+ },
+ "Improvement_or_decline": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Improvised_explosive_device": {
+  "Bomb": [
+   "a",
+   "b"
+  ]
+ },
+ "Inclination": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Inclusion": {
+  "Total": [
+   "a",
+   "b"
+  ]
+ },
+ "Inclusion_scenario": {
+  "Whole": [
+   "a",
+   "b"
+  ]
+ },
+ "Increment": {
+  "Class": [
+   "a",
+   "b"
+  ]
+ },
+ "Indicating": {
+  "Communicator": [
+   "a",
+   "b"
+  ]
+ },
+ "Indigenous_origin": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Individual_history": {
+  "Participant": [
+   "a",
+   "b"
+  ]
+ },
+ "Ineffability": {
+  "Stimulus": [
+   "a",
+   "b"
+  ]
+ },
+ "Infecting": {
+  "Infection": [
+   "a",
+   "b"
+  ]
+ },
+ "Influencing_potential": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Information": {
+  "Information": [
+   "a",
+   "b"
+  ]
+ },
+ "Information_display": {
+  "Display": [
+   "a",
+   "b"
+  ]
+ },
+ "Infrastructure": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Ingest_substance": {
+  "Delivery_device": [
+   "a",
+   "b"
+  ]
+ },
+ "Ingestion": {
+  "Ingestor": [
+   "a",
+   "b"
+  ]
+ },
+ "Ingredients": {
+  "Material": [
+   "a",
+   "b"
+  ]
+ },
+ "Inherent_purpose": {
+  "Apparatus": [
+   "a",
+   "b"
+  ]
+ },
+ "Inhibit_motion_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Inhibit_movement": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Inspecting": {
+  "Desired_state_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Installing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Instance": {
+  "Instance": [
+   "a",
+   "b"
+  ]
+ },
+ "Institutionalization": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Institutions": {
+  "Institution": [
+   "a",
+   "b"
+  ]
+ },
+ "Intentional_deception": {
+  "Deceiver": [
+   "a",
+   "b"
+  ]
+ },
+ "Intentional_traversing": {
+  "Path_shape": [
+   "a",
+   "b"
+  ]
+ },
+ "Intentionally_act": {
+  "Act": [
+   "a",
+   "b"
+  ]
+ },
+ "Intentionally_affect": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Intentionally_create": {
+  "Creator": [
+   "a",
+   "b"
+  ]
+ },
+ "Intercepting": {
+  "Interceptor": [
+   "a",
+   "b"
+  ]
+ },
+ "Interior_profile_relation": {
+  "Figure": [
+   "a",
+   "b"
+  ]
+ },
+ "Interrupt_process": {
+  "Cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Intoxicants": {
+  "Intoxicant": [
+   "a",
+   "b"
+  ]
+ },
+ "Intoxication": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Invading": {
+  "Land": [
+   "a",
+   "b"
+  ]
+ },
+ "Invasion_scenario": {
+  "Invader": [
+   "a",
+   "b"
+  ]
+ },
+ "Irregular_combatants": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "Isolated_places": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Judgment": {
+  "Expressor": [
+   "a",
+   "b"
+  ]
+ },
+ "Judgment_communication": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Reason": [
+   "a",
+   "b"
+  ]
+ },
+ "Judgment_direct_address": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Reason": [
+   "a",
+   "b"
+  ]
+ },
+ "Judgment_of_intensity": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Judicial_body": {
+  "Judicial_body": [
+   "a",
+   "b"
+  ]
+ },
+ "Jury_deliberation": {
+  "Possible_sentence": [
+   "a",
+   "b"
+  ]
+ },
+ "Just_found_out": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Justifying": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Key": {
+  "Function": [
+   "a",
+   "b"
+  ]
+ },
+ "Kidnapping": {
+  "Perpetrator": [
+   "a",
+   "b"
+  ]
+ },
+ "Killing": {
+  "Means": [
+   "a",
+   "b"
+  ]
+ },
+ "Kinship": {
+  "Alter": [
+   "a",
+   "b"
+  ],
+  "Ego": [
+   "a",
+   "b"
+  ]
+ },
+ "Knot_creation": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Knot_creation_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Labeling": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Labor_product": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Launch_process": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Law": {
+  "Forbidden": [
+   "a",
+   "b"
+  ]
+ },
+ "Law_enforcement_agency": {
+  "Agency": [
+   "a",
+   "b"
+  ]
+ },
+ "Leadership": {
+  "Activity": [
+   "a",
+   "b"
+  ],
+  "Role": [
+   "a",
+   "b"
+  ]
+ },
+ "Leaving_traces": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Left_to_do": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Legal_rulings": {
+  "Authority": [
+   "a",
+   "b"
+  ]
+ },
+ "Legality": {
+  "Action": [
+   "a",
+   "b"
+  ]
+ },
+ "Lending": {
+  "Borrower": [
+   "a",
+   "b"
+  ]
+ },
+ "Level_of_force_exertion": {
+  "Force": [
+   "a",
+   "b"
+  ]
+ },
+ "Level_of_force_resistance": {
+  "Resisting_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Level_of_light": {
+  "Location": [
+   "a",
+   "b"
+  ]
+ },
+ "Light_movement": {
+  "Emitter": [
+   "a",
+   "b"
+  ],
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Likelihood": {
+  "Hypothetical_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Limitation": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Limiting": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Linguistic_meaning": {
+  "Referent": [
+   "a",
+   "b"
+  ]
+ },
+ "Lively_place": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Living_conditions": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Locale": {
+  "Locale": [
+   "a",
+   "b"
+  ]
+ },
+ "Locale_by_characteristic_entity": {
+  "Locale": [
+   "a",
+   "b"
+  ]
+ },
+ "Locale_by_collocation": {
+  "Profiled_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Locale_by_event": {
+  "Locale": [
+   "a",
+   "b"
+  ]
+ },
+ "Locale_by_ownership": {
+  "Locale": [
+   "a",
+   "b"
+  ]
+ },
+ "Locale_by_use": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Locale_closure": {
+  "Locale": [
+   "a",
+   "b"
+  ]
+ },
+ "Locating": {
+  "Location": [
+   "a",
+   "b"
+  ]
+ },
+ "Location_in_time": {
+  "Relative_time": [
+   "a",
+   "b"
+  ]
+ },
+ "Location_of_light": {
+  "Figure": [
+   "a",
+   "b"
+  ]
+ },
+ "Location_on_path": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Locative_relation": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Locative_scenario": {
+  "Figure": [
+   "a",
+   "b"
+  ]
+ },
+ "Lodging_scenario": {
+  "Host": [
+   "a",
+   "b"
+  ]
+ },
+ "Lose_possession": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Lose_possession_scenario": {
+  "Donor": [
+   "a",
+   "b"
+  ]
+ },
+ "Losing": {
+  "Owner": [
+   "a",
+   "b"
+  ]
+ },
+ "Losing_it": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Losing_someone": {
+  "Sufferer": [
+   "a",
+   "b"
+  ]
+ },
+ "Losing_track_of": {
+  "Perceiver": [
+   "a",
+   "b"
+  ]
+ },
+ "Losing_track_of_perceiver": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Losing_track_of_theme": {
+  "Perceiver": [
+   "a",
+   "b"
+  ]
+ },
+ "Luck": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Make_acquaintance": {
+  "Time": [
+   "a",
+   "b"
+  ]
+ },
+ "Make_agreement_on_action": {
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Make_cognitive_connection": {
+  "Concept_1": [
+   "a",
+   "b"
+  ],
+  "Concept_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Make_compromise": {
+  "Party_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Make_noise": {
+  "Noisy_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Making_arrangements": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Making_faces": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Manipulate_into_doing": {
+  "Goods": [
+   "a",
+   "b"
+  ]
+ },
+ "Manipulate_into_shape": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Manipulation": {
+  "Bodypart_of_agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Manner": {
+  "Comparison_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Manner_of_life": {
+  "Lifestyle": [
+   "a",
+   "b"
+  ]
+ },
+ "Manufacturing": {
+  "Producer": [
+   "a",
+   "b"
+  ]
+ },
+ "Margin_of_resolution": {
+  "Outcome": [
+   "a",
+   "b"
+  ]
+ },
+ "Mass_motion": {
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Mathematical_relationship": {
+  "Expression_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Means": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Measurable_attributes": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Measure_area": {
+  "Unit": [
+   "a",
+   "b"
+  ]
+ },
+ "Measure_by_action": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Measure_duration": {
+  "Count": [
+   "a",
+   "b"
+  ]
+ },
+ "Measure_linear_extent": {
+  "Count": [
+   "a",
+   "b"
+  ]
+ },
+ "Measure_mass": {
+  "Count": [
+   "a",
+   "b"
+  ]
+ },
+ "Measure_scenario": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Measure_volume": {
+  "Count": [
+   "a",
+   "b"
+  ]
+ },
+ "Measures": {
+  "Count": [
+   "a",
+   "b"
+  ]
+ },
+ "Medical_conditions": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Medical_instruments": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Medical_interaction_scenario": {
+  "Medic": [
+   "a",
+   "b"
+  ]
+ },
+ "Medical_intervention": {
+  "Intervention": [
+   "a",
+   "b"
+  ]
+ },
+ "Medical_professionals": {
+  "Type": [
+   "a",
+   "b"
+  ]
+ },
+ "Medical_specialties": {
+  "Specialty": [
+   "a",
+   "b"
+  ]
+ },
+ "Medium": {
+  "Text": [
+   "a",
+   "b"
+  ]
+ },
+ "Meet_specifications": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Meet_with": {
+  "Party_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Meet_with_response": {
+  "Trigger": [
+   "a",
+   "b"
+  ]
+ },
+ "Member_of_military": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "Membership": {
+  "Member": [
+   "a",
+   "b"
+  ]
+ },
+ "Memorization": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Memory": {
+  "Content": [
+   "a",
+   "b"
+  ]
+ },
+ "Mental_activity": {
+  "Sentient_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Mental_property": {
+  "Behavior": [
+   "a",
+   "b"
+  ]
+ },
+ "Mental_stimulus_exp_focus": {
+  "State": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Mental_stimulus_stimulus_focus": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Mention": {
+  "Communicator": [
+   "a",
+   "b"
+  ]
+ },
+ "Military": {
+  "Force": [
+   "a",
+   "b"
+  ]
+ },
+ "Military_operation": {
+  "Area": [
+   "a",
+   "b"
+  ]
+ },
+ "Mining": {
+  "Miner": [
+   "a",
+   "b"
+  ]
+ },
+ "Misdeed": {
+  "Wrongdoer": [
+   "a",
+   "b"
+  ]
+ },
+ "Money": {
+  "Money": [
+   "a",
+   "b"
+  ]
+ },
+ "Morality_evaluation": {
+  "Behavior": [
+   "a",
+   "b"
+  ]
+ },
+ "Motion": {
+  "Direction": [
+   "a",
+   "b"
+  ]
+ },
+ "Motion_directional": {
+  "Direction": [
+   "a",
+   "b"
+  ]
+ },
+ "Motion_noise": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Motion_scenario": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Moving_in_place": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Name_conferral": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Namesake": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Natural_features": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Needing": {
+  "Dependent": [
+   "a",
+   "b"
+  ]
+ },
+ "Negation": {
+  "Negated_proposition": [
+   "a",
+   "b"
+  ]
+ },
+ "Negative_conditional": {
+  "Profiled_possibility": [
+   "a",
+   "b"
+  ]
+ },
+ "Network": {
+  "Network": [
+   "a",
+   "b"
+  ]
+ },
+ "Noise_makers": {
+  "Noise_maker": [
+   "a",
+   "b"
+  ]
+ },
+ "Non-commutative_process": {
+  "Term_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Non-commutative_statement": {
+  "Term_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Non-gradable_proximity": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Noncombatant": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "Notability": {
+  "Name": [
+   "a",
+   "b"
+  ]
+ },
+ "Notification_of_charges": {
+  "Arraign_authority": [
+   "a",
+   "b"
+  ]
+ },
+ "Nuclear_process": {
+  "Element": [
+   "a",
+   "b"
+  ]
+ },
+ "Objective_influence": {
+  "Influencing_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Obligation_scenario": {
+  "Responsible_party": [
+   "a",
+   "b"
+  ]
+ },
+ "Obscurity": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Obviousness": {
+  "Phenomenon": [
+   "a",
+   "b"
+  ]
+ },
+ "Occupy_rank": {
+  "Rank": [
+   "a",
+   "b"
+  ]
+ },
+ "Offenses": {
+  "Degree": [
+   "a",
+   "b"
+  ]
+ },
+ "Offering": {
+  "Offerer": [
+   "a",
+   "b"
+  ]
+ },
+ "Offshoot": {
+  "Original_body": [
+   "a",
+   "b"
+  ]
+ },
+ "Omen": {
+  "Outcome": [
+   "a",
+   "b"
+  ]
+ },
+ "Ontogeny": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Openness": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Operate_vehicle": {
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Operate_vehicle_scenario": {
+  "Operator": [
+   "a",
+   "b"
+  ]
+ },
+ "Operating_a_system": {
+  "System": [
+   "a",
+   "b"
+  ]
+ },
+ "Operational_testing": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Opinion": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Opportunity": {
+  "Opportunity": [
+   "a",
+   "b"
+  ]
+ },
+ "Optical_image": {
+  "Image": [
+   "a",
+   "b"
+  ]
+ },
+ "Ordinal_numbers": {
+  "Type": [
+   "a",
+   "b"
+  ]
+ },
+ "Organization": {
+  "Organization": [
+   "a",
+   "b"
+  ]
+ },
+ "Origin": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Others_situation_as_stimulus": {
+  "Other": [
+   "a",
+   "b"
+  ]
+ },
+ "Out_of_existence": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Pardon": {
+  "Offender": [
+   "a",
+   "b"
+  ]
+ },
+ "Part_edge": {
+  "Orientation": [
+   "a",
+   "b"
+  ]
+ },
+ "Part_inner_outer": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Part_ordered_segments": {
+  "Ordinality": [
+   "a",
+   "b"
+  ]
+ },
+ "Part_orientational": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Part_piece": {
+  "Piece": [
+   "a",
+   "b"
+  ]
+ },
+ "Part_whole": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Partiality": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Sides": [
+   "a",
+   "b"
+  ]
+ },
+ "Participation": {
+  "Participants": [
+   "a",
+   "b"
+  ]
+ },
+ "Partitive": {
+  "Subset": [
+   "a",
+   "b"
+  ]
+ },
+ "Passing": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Passing_off": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Path_shape": {
+  "Direction": [
+   "a",
+   "b"
+  ]
+ },
+ "Path_traveled": {
+  "Path": [
+   "a",
+   "b"
+  ]
+ },
+ "Patrolling": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Pattern": {
+  "Entities": [
+   "a",
+   "b"
+  ]
+ },
+ "People": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "People_along_political_spectrum": {
+  "Individual": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_age": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_jurisdiction": {
+  "Jurisdiction": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_military_specialty": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_morality": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_origin": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_religion": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_residence": {
+  "Known_resident": [
+   "a",
+   "b"
+  ]
+ },
+ "People_by_vocation": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "Perception": {
+  "Perceiver": [
+   "a",
+   "b"
+  ]
+ },
+ "Perception_active": {
+  "Direction": [
+   "a",
+   "b"
+  ],
+  "Perceiver_agentive": [
+   "a",
+   "b"
+  ]
+ },
+ "Perception_body": {
+  "Body_part": [
+   "a",
+   "b"
+  ]
+ },
+ "Perception_experience": {
+  "Body_part": [
+   "a",
+   "b"
+  ]
+ },
+ "Performers": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "Performers_and_roles": {
+  "Audience": [
+   "a",
+   "b"
+  ]
+ },
+ "Performing_arts": {
+  "Performer": [
+   "a",
+   "b"
+  ]
+ },
+ "Personal_relationship": {
+  "Partner_1": [
+   "a",
+   "b"
+  ],
+  "Partner_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Personal_success": {
+  "Person": [
+   "a",
+   "b"
+  ]
+ },
+ "Physical_artworks": {
+  "Artifact": [
+   "a",
+   "b"
+  ]
+ },
+ "Physical_entity": {
+  "Constituents": [
+   "a",
+   "b"
+  ]
+ },
+ "Piracy": {
+  "Vehicle": [
+   "a",
+   "b"
+  ]
+ },
+ "Placing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Placing_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Planned_trajectory": {
+  "Path": [
+   "a",
+   "b"
+  ]
+ },
+ "Planting": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Plants": {
+  "Plant": [
+   "a",
+   "b"
+  ]
+ },
+ "Point_of_dispute": {
+  "Question": [
+   "a",
+   "b"
+  ]
+ },
+ "Political_actions": {
+  "Activists": [
+   "a",
+   "b"
+  ]
+ },
+ "Political_locales": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Popularity": {
+  "Evaluee": [
+   "a",
+   "b"
+  ]
+ },
+ "Posing_as": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Position_on_a_scale": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Possession": {
+  "Owner": [
+   "a",
+   "b"
+  ]
+ },
+ "Possibility": {
+  "Possible_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Post_getting": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Post_giving": {
+  "Donor": [
+   "a",
+   "b"
+  ]
+ },
+ "Post_lose_possession": {
+  "Owner": [
+   "a",
+   "b"
+  ]
+ },
+ "Post_receiving": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Post_transfer": {
+  "Donor": [
+   "a",
+   "b"
+  ]
+ },
+ "Posture": {
+  "Point_of_contact": [
+   "a",
+   "b"
+  ]
+ },
+ "Practice": {
+  "Action": [
+   "a",
+   "b"
+  ]
+ },
+ "Praiseworthiness": {
+  "Evaluee": [
+   "a",
+   "b"
+  ]
+ },
+ "Prank": {
+  "Prank": [
+   "a",
+   "b"
+  ]
+ },
+ "Pre_getting": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Pre_giving": {
+  "Donor": [
+   "a",
+   "b"
+  ]
+ },
+ "Pre_lose_possession": {
+  "Owner": [
+   "a",
+   "b"
+  ]
+ },
+ "Pre_receiving": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Pre_transfer": {
+  "Donor": [
+   "a",
+   "b"
+  ]
+ },
+ "Precariousness": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Precipitation": {
+  "Precipitation": [
+   "a",
+   "b"
+  ]
+ },
+ "Predicament": {
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Predicting": {
+  "Eventuality": [
+   "a",
+   "b"
+  ],
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Preference": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Preferred_alternative_scenario": {
+  "Profiled_possibility": [
+   "a",
+   "b"
+  ]
+ },
+ "Preliminaries": {
+  "Preparatory_act": [
+   "a",
+   "b"
+  ]
+ },
+ "Presence": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Presentation_of_mitigation": {
+  "Mitigating_situation": [
+   "a",
+   "b"
+  ]
+ },
+ "Preserving": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Prevarication": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Prevent_or_allow_possession": {
+  "Potential_hindrance": [
+   "a",
+   "b"
+  ]
+ },
+ "Preventing_or_letting": {
+  "Potential_hindrance": [
+   "a",
+   "b"
+  ]
+ },
+ "Price_per_unit": {
+  "Product": [
+   "a",
+   "b"
+  ]
+ },
+ "Prison": {
+  "Operator": [
+   "a",
+   "b"
+  ]
+ },
+ "Probability": {
+  "Odds": [
+   "a",
+   "b"
+  ]
+ },
+ "Process": {
+  "Explanation": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_completed_state": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_continue": {
+  "Depictive": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_end": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_initial_state": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_pause": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_resume": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_start": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_stop": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_stopped_state": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Process_uncompleted_state": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Processing_materials": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Procreative_sex": {
+  "Participants": [
+   "a",
+   "b"
+  ]
+ },
+ "Product_delivery": {
+  "Deliverer": [
+   "a",
+   "b"
+  ]
+ },
+ "Product_development": {
+  "Developer": [
+   "a",
+   "b"
+  ]
+ },
+ "Product_development_scenario": {
+  "Developer": [
+   "a",
+   "b"
+  ]
+ },
+ "Product_line": {
+  "Brand": [
+   "a",
+   "b"
+  ],
+  "Collection": [
+   "a",
+   "b"
+  ]
+ },
+ "Progression": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Prohibiting_or_licensing": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Project": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Proliferating_in_number": {
+  "Final_number": [
+   "a",
+   "b"
+  ]
+ },
+ "Prominence": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Proper_reference": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Proportion": {
+  "Criteria": [
+   "a",
+   "b"
+  ]
+ },
+ "Proportional_quantity": {
+  "Denoted_quantity": [
+   "a",
+   "b"
+  ]
+ },
+ "Protecting": {
+  "Protection": [
+   "a",
+   "b"
+  ]
+ },
+ "Protest": {
+  "Action": [
+   "a",
+   "b"
+  ]
+ },
+ "Provide_lodging": {
+  "Host": [
+   "a",
+   "b"
+  ]
+ },
+ "Proximity_image_schema": {
+  "Near_profiled_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Public_services": {
+  "Institution": [
+   "a",
+   "b"
+  ]
+ },
+ "Publishing": {
+  "Publisher": [
+   "a",
+   "b"
+  ]
+ },
+ "Punctual_perception": {
+  "Perceiver": [
+   "a",
+   "b"
+  ]
+ },
+ "Purpose": {
+  "Agent": [
+   "a",
+   "b"
+  ],
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Putting_out_fire": {
+  "Depictive": [
+   "a",
+   "b"
+  ]
+ },
+ "Quantified_mass": {
+  "Mass": [
+   "a",
+   "b"
+  ]
+ },
+ "Quantity": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Quarreling": {
+  "Arguers": [
+   "a",
+   "b"
+  ]
+ },
+ "Questioning": {
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Quitting": {
+  "Position": [
+   "a",
+   "b"
+  ]
+ },
+ "Quitting_a_place": {
+  "Self_mover": [
+   "a",
+   "b"
+  ]
+ },
+ "Race_descriptor": {
+  "Person": [
+   "a",
+   "b"
+  ]
+ },
+ "Range": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Rank": {
+  "Rank": [
+   "a",
+   "b"
+  ]
+ },
+ "Ranked_expectation": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Rape": {
+  "Perpetrator": [
+   "a",
+   "b"
+  ]
+ },
+ "Rashness": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Rate_description": {
+  "Rate": [
+   "a",
+   "b"
+  ]
+ },
+ "Rate_quantification": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Ratification": {
+  "Ratifier": [
+   "a",
+   "b"
+  ]
+ },
+ "Reading_activity": {
+  "Reader": [
+   "a",
+   "b"
+  ]
+ },
+ "Reading_aloud": {
+  "Addressee": [
+   "a",
+   "b"
+  ]
+ },
+ "Reading_perception": {
+  "Reader": [
+   "a",
+   "b"
+  ]
+ },
+ "Reason": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Reasoning": {
+  "Content": [
+   "a",
+   "b"
+  ]
+ },
+ "Reassuring": {
+  "Situation": [
+   "a",
+   "b"
+  ]
+ },
+ "Rebellion": {
+  "Rebel": [
+   "a",
+   "b"
+  ]
+ },
+ "Receive_visitor_scenario": {
+  "Host": [
+   "a",
+   "b"
+  ]
+ },
+ "Receiving": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Receiving_scenario": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Reciprocality": {
+  "Protagonist_1": [
+   "a",
+   "b"
+  ],
+  "Protagonist_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Recording": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Records": {
+  "Record": [
+   "a",
+   "b"
+  ]
+ },
+ "Recovery": {
+  "Affliction": [
+   "a",
+   "b"
+  ],
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Redirecting": {
+  "Direction": [
+   "a",
+   "b"
+  ]
+ },
+ "Reference_text": {
+  "Source_of_information": [
+   "a",
+   "b"
+  ]
+ },
+ "Referring_by_name": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Reforming_a_system": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Regard": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Region_with_portal": {
+  "Interior": [
+   "a",
+   "b"
+  ]
+ },
+ "Rejuvenation": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Relating_concepts": {
+  "Concept_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Relation": {
+  "Entity_1": [
+   "a",
+   "b"
+  ],
+  "Entity_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Relation_between_individuals": {
+  "Individual_1": [
+   "a",
+   "b"
+  ],
+  "Individual_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Relational_location": {
+  "Profiled_region": [
+   "a",
+   "b"
+  ]
+ },
+ "Relational_natural_features": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Relational_political_locales": {
+  "Constituent_parts": [
+   "a",
+   "b"
+  ]
+ },
+ "Relational_quantity": {
+  "Rate": [
+   "a",
+   "b"
+  ]
+ },
+ "Relative_time": {
+  "Focal_occasion": [
+   "a",
+   "b"
+  ]
+ },
+ "Releasing": {
+  "Captor": [
+   "a",
+   "b"
+  ]
+ },
+ "Releasing_from_custody": {
+  "Authorities": [
+   "a",
+   "b"
+  ]
+ },
+ "Reliance": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Reliance_on_expectation": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Religious_belief": {
+  "Element": [
+   "a",
+   "b"
+  ]
+ },
+ "Remainder": {
+  "Original_context": [
+   "a",
+   "b"
+  ]
+ },
+ "Remembering_experience": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Remembering_information": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Remembering_to_do": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Removing": {
+  "Cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Removing_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Render_nonfunctional": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Renting": {
+  "Lessee": [
+   "a",
+   "b"
+  ]
+ },
+ "Renting_out": {
+  "Lessee": [
+   "a",
+   "b"
+  ]
+ },
+ "Renunciation": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Reparation": {
+  "Gift": [
+   "a",
+   "b"
+  ]
+ },
+ "Repayment": {
+  "Loaner": [
+   "a",
+   "b"
+  ]
+ },
+ "Repel": {
+  "Enemy": [
+   "a",
+   "b"
+  ]
+ },
+ "Replacing": {
+  "Means": [
+   "a",
+   "b"
+  ]
+ },
+ "Reporting": {
+  "Wrongdoer": [
+   "a",
+   "b"
+  ]
+ },
+ "Representative": {
+  "Origin": [
+   "a",
+   "b"
+  ]
+ },
+ "Representing": {
+  "Phenomenon": [
+   "a",
+   "b"
+  ]
+ },
+ "Request": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Request_entity": {
+  "Customer": [
+   "a",
+   "b"
+  ]
+ },
+ "Required_event": {
+  "Required_situation": [
+   "a",
+   "b"
+  ]
+ },
+ "Requirement_scenario": {
+  "Dependent": [
+   "a",
+   "b"
+  ]
+ },
+ "Rescuing": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Research": {
+  "Field": [
+   "a",
+   "b"
+  ]
+ },
+ "Reserving": {
+  "Client": [
+   "a",
+   "b"
+  ]
+ },
+ "Reshaping": {
+  "Deformer": [
+   "a",
+   "b"
+  ]
+ },
+ "Residence": {
+  "Co_resident": [
+   "a",
+   "b"
+  ]
+ },
+ "Resolve_problem": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Respond_to_proposal": {
+  "Proposal": [
+   "a",
+   "b"
+  ]
+ },
+ "Response": {
+  "Response": [
+   "a",
+   "b"
+  ]
+ },
+ "Response_scenario": {
+  "Responding_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Responsibility": {
+  "Act": [
+   "a",
+   "b"
+  ]
+ },
+ "Rest": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Result_of_attempt_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Resurrection": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Retaining": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Reveal_secret": {
+  "Speaker": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Revenge": {
+  "Avenger": [
+   "a",
+   "b"
+  ],
+  "Injury": [
+   "a",
+   "b"
+  ]
+ },
+ "Revolution": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Rewards_and_punishments": {
+  "Agent": [
+   "a",
+   "b"
+  ],
+  "Reason": [
+   "a",
+   "b"
+  ]
+ },
+ "Ride_vehicle": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Rising_to_a_challenge": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Risk_scenario": {
+  "Asset": [
+   "a",
+   "b"
+  ]
+ },
+ "Risky_situation": {
+  "Situation": [
+   "a",
+   "b"
+  ]
+ },
+ "Rite": {
+  "Leader": [
+   "a",
+   "b"
+  ],
+  "Member": [
+   "a",
+   "b"
+  ]
+ },
+ "Roadways": {
+  "Roadway": [
+   "a",
+   "b"
+  ]
+ },
+ "Robbery": {
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Rope_manipulation": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Rotting": {
+  "Patient": [
+   "a",
+   "b"
+  ]
+ },
+ "Run_risk": {
+  "Action": [
+   "a",
+   "b"
+  ],
+  "Bad_outcome": [
+   "a",
+   "b"
+  ]
+ },
+ "Sacrificing_for": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Satisfying": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Scarcity": {
+  "Collection": [
+   "a",
+   "b"
+  ]
+ },
+ "Scheduling": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Scope": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Scouring": {
+  "Searcher": [
+   "a",
+   "b"
+  ]
+ },
+ "Scrutinizing_for": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Scrutiny": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Searching_scenario": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Secrecy_status": {
+  "Phenomenon": [
+   "a",
+   "b"
+  ]
+ },
+ "See_through": {
+  "Cognizer": [
+   "a",
+   "b"
+  ]
+ },
+ "Seeking": {
+  "Cognizer_agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Seeking_to_achieve": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Self_control": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Self_motion": {
+  "Goal": [
+   "a",
+   "b"
+  ]
+ },
+ "Sending": {
+  "Recipient": [
+   "a",
+   "b"
+  ],
+  "Transport_means": [
+   "a",
+   "b"
+  ]
+ },
+ "Sensation": {
+  "Perceiver_passive": [
+   "a",
+   "b"
+  ]
+ },
+ "Sent_items": {
+  "Sender": [
+   "a",
+   "b"
+  ]
+ },
+ "Sentencing": {
+  "Convict": [
+   "a",
+   "b"
+  ]
+ },
+ "Separating": {
+  "Part_1": [
+   "a",
+   "b"
+  ],
+  "Part_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Sequence": {
+  "Entity_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Serving_in_capacity": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Set_of_interrelated_entities": {
+  "Component_entities": [
+   "a",
+   "b"
+  ]
+ },
+ "Set_relation": {
+  "Superset": [
+   "a",
+   "b"
+  ]
+ },
+ "Setting_back_burn": {
+  "Firefighter": [
+   "a",
+   "b"
+  ]
+ },
+ "Setting_fire": {
+  "Flame": [
+   "a",
+   "b"
+  ]
+ },
+ "Setting_out": {
+  "Self_mover": [
+   "a",
+   "b"
+  ]
+ },
+ "Severity_of_offense": {
+  "Offense": [
+   "a",
+   "b"
+  ]
+ },
+ "Sex": {
+  "Participants": [
+   "a",
+   "b"
+  ]
+ },
+ "Sexual_reproduction_scenario": {
+  "Parents": [
+   "a",
+   "b"
+  ]
+ },
+ "Shaped_part": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Shapes": {
+  "Substance": [
+   "a",
+   "b"
+  ]
+ },
+ "Sharing": {
+  "Protagonists": [
+   "a",
+   "b"
+  ]
+ },
+ "Sharpness": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Shoot_projectiles": {
+  "Firearm": [
+   "a",
+   "b"
+  ]
+ },
+ "Shooting_scenario": {
+  "Firearm": [
+   "a",
+   "b"
+  ]
+ },
+ "Shopping": {
+  "Shopper": [
+   "a",
+   "b"
+  ]
+ },
+ "Short_selling": {
+  "Lender": [
+   "a",
+   "b"
+  ]
+ },
+ "Sidereal_appearance": {
+  "Depictive": [
+   "a",
+   "b"
+  ]
+ },
+ "Sign": {
+  "Indicator": [
+   "a",
+   "b"
+  ]
+ },
+ "Sign_agreement": {
+  "Signature": [
+   "a",
+   "b"
+  ]
+ },
+ "Silencing": {
+  "Expressor": [
+   "a",
+   "b"
+  ]
+ },
+ "Similarity": {
+  "Entities": [
+   "a",
+   "b"
+  ]
+ },
+ "Simple_name": {
+  "Term": [
+   "a",
+   "b"
+  ]
+ },
+ "Simple_naming": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Simultaneity": {
+  "Profiled_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Size": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Sleep": {
+  "Sleeper": [
+   "a",
+   "b"
+  ]
+ },
+ "Sleep_wake_cycle": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Smuggling": {
+  "Path": [
+   "a",
+   "b"
+  ]
+ },
+ "Soaking": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Soaking_up": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Sociability": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Social_behavior_evaluation": {
+  "Individual": [
+   "a",
+   "b"
+  ]
+ },
+ "Social_connection": {
+  "Individuals": [
+   "a",
+   "b"
+  ]
+ },
+ "Social_desirability": {
+  "Evaluee": [
+   "a",
+   "b"
+  ]
+ },
+ "Social_event": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Social_event_collective": {
+  "Attendees": [
+   "a",
+   "b"
+  ]
+ },
+ "Social_event_individuals": {
+  "Party_1": [
+   "a",
+   "b"
+  ]
+ },
+ "Social_interaction_evaluation": {
+  "Behavior": [
+   "a",
+   "b"
+  ]
+ },
+ "Socially_significant_history_scenario": {
+  "Event": [
+   "a",
+   "b"
+  ]
+ },
+ "Sole_instance": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Sound_level": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Sound_movement": {
+  "Location_of_sound_source": [
+   "a",
+   "b"
+  ]
+ },
+ "Sounds": {
+  "Noisy_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Source_of_getting": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Source_path_goal": {
+  "Trajector": [
+   "a",
+   "b"
+  ]
+ },
+ "Spatial_co-location": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Spatial_contact": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Speak_on_topic": {
+  "Audience": [
+   "a",
+   "b"
+  ]
+ },
+ "Specific_individual": {
+  "Type": [
+   "a",
+   "b"
+  ]
+ },
+ "Speed_description": {
+  "Attribute": [
+   "a",
+   "b"
+  ]
+ },
+ "Spelling_and_pronouncing": {
+  "Formal_realization": [
+   "a",
+   "b"
+  ]
+ },
+ "Sports_jargon": {
+  "Competition": [
+   "a",
+   "b"
+  ]
+ },
+ "Stage_of_progress": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Standing_by": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "State": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "State_continue": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "State_of_entity": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Statement": {
+  "Medium": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Stimulus_focus": {
+  "Stimulus": [
+   "a",
+   "b"
+  ]
+ },
+ "Stinginess": {
+  "Behavior": [
+   "a",
+   "b"
+  ]
+ },
+ "Store": {
+  "Supply": [
+   "a",
+   "b"
+  ]
+ },
+ "Storing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Strictness": {
+  "Issue": [
+   "a",
+   "b"
+  ],
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Studying": {
+  "Teacher": [
+   "a",
+   "b"
+  ]
+ },
+ "Suasion": {
+  "Text": [
+   "a",
+   "b"
+  ],
+  "Topic": [
+   "a",
+   "b"
+  ]
+ },
+ "Subjective_influence": {
+  "Action": [
+   "a",
+   "b"
+  ]
+ },
+ "Subjective_temperature": {
+  "Body_part": [
+   "a",
+   "b"
+  ]
+ },
+ "Submitting_documents": {
+  "Submittor": [
+   "a",
+   "b"
+  ]
+ },
+ "Subordinates_and_superiors": {
+  "Superior": [
+   "a",
+   "b"
+  ]
+ },
+ "Subsisting": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Substance": {
+  "Constituents": [
+   "a",
+   "b"
+  ]
+ },
+ "Substance_by_phase": {
+  "Substance": [
+   "a",
+   "b"
+  ]
+ },
+ "Subversion": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Success_or_failure": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Successful_action": {
+  "Means": [
+   "a",
+   "b"
+  ]
+ },
+ "Successfully_communicate_message": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Sufficiency": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Suicide_attack": {
+  "Victim": [
+   "a",
+   "b"
+  ]
+ },
+ "Suitability": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Summarizing": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Supply": {
+  "Supplier": [
+   "a",
+   "b"
+  ]
+ },
+ "Supporting": {
+  "Supporter": [
+   "a",
+   "b"
+  ]
+ },
+ "Surpassing": {
+  "Profiled_item": [
+   "a",
+   "b"
+  ],
+  "Standard_item": [
+   "a",
+   "b"
+  ]
+ },
+ "Surrendering": {
+  "Fugitive": [
+   "a",
+   "b"
+  ]
+ },
+ "Surrendering_possession": {
+  "Surrenderer": [
+   "a",
+   "b"
+  ]
+ },
+ "Surrounding": {
+  "Figure": [
+   "a",
+   "b"
+  ]
+ },
+ "Surviving": {
+  "Survivor": [
+   "a",
+   "b"
+  ]
+ },
+ "Suspicion": {
+  "Authority": [
+   "a",
+   "b"
+  ]
+ },
+ "Symmetrical_collective_reciprocality": {
+  "Protagonists": [
+   "a",
+   "b"
+  ]
+ },
+ "System": {
+  "Salient_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "System_complexity": {
+  "System": [
+   "a",
+   "b"
+  ]
+ },
+ "Take_place_of": {
+  "New": [
+   "a",
+   "b"
+  ]
+ },
+ "Taking": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Taking_captive": {
+  "Captive": [
+   "a",
+   "b"
+  ]
+ },
+ "Taking_sides": {
+  "Side": [
+   "a",
+   "b"
+  ]
+ },
+ "Taking_time": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Talking_into": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Tasting": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Team": {
+  "Members": [
+   "a",
+   "b"
+  ]
+ },
+ "Telling": {
+  "Message": [
+   "a",
+   "b"
+  ],
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Temperature": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Temporal_collocation": {
+  "Trajector_entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Temporal_pattern": {
+  "Process": [
+   "a",
+   "b"
+  ]
+ },
+ "Temporal_subregion": {
+  "Subpart": [
+   "a",
+   "b"
+  ]
+ },
+ "Temporary_group": {
+  "Temporary_group": [
+   "a",
+   "b"
+  ]
+ },
+ "Temporary_leave": {
+  "Person": [
+   "a",
+   "b"
+  ]
+ },
+ "Temporary_stay": {
+  "Location": [
+   "a",
+   "b"
+  ]
+ },
+ "Temporary_transfer_scenario": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Terms_of_agreement": {
+  "Agreement": [
+   "a",
+   "b"
+  ]
+ },
+ "Terrorism": {
+  "Terrorist": [
+   "a",
+   "b"
+  ]
+ },
+ "Text": {
+  "Author": [
+   "a",
+   "b"
+  ]
+ },
+ "Text_creation": {
+  "Author": [
+   "a",
+   "b"
+  ]
+ },
+ "Theft": {
+  "Source": [
+   "a",
+   "b"
+  ]
+ },
+ "Thermodynamic_phase": {
+  "Matter": [
+   "a",
+   "b"
+  ]
+ },
+ "Thriving": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Thwarting": {
+  "Action": [
+   "a",
+   "b"
+  ]
+ },
+ "Time_period_of_action": {
+  "Enabled_action": [
+   "a",
+   "b"
+  ]
+ },
+ "Time_vector": {
+  "Landmark_event": [
+   "a",
+   "b"
+  ]
+ },
+ "Timespan": {
+  "Duration": [
+   "a",
+   "b"
+  ]
+ },
+ "Timetable": {
+  "Timetable": [
+   "a",
+   "b"
+  ]
+ },
+ "Tolerating": {
+  "Content": [
+   "a",
+   "b"
+  ],
+  "Experiencer": [
+   "a",
+   "b"
+  ]
+ },
+ "Tool_purpose": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Topic": {
+  "Text": [
+   "a",
+   "b"
+  ]
+ },
+ "Touring": {
+  "Tourist": [
+   "a",
+   "b"
+  ]
+ },
+ "Toxic_substance": {
+  "Toxin_source": [
+   "a",
+   "b"
+  ]
+ },
+ "Transfer": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Transfer_scenario": {
+  "Recipient": [
+   "a",
+   "b"
+  ]
+ },
+ "Transition_to_a_quality": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Transition_to_a_situation": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Transition_to_state": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Transitive_action": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Translating": {
+  "Source_representation": [
+   "a",
+   "b"
+  ],
+  "Target_representation": [
+   "a",
+   "b"
+  ]
+ },
+ "Transportation_status": {
+  "Rider": [
+   "a",
+   "b"
+  ]
+ },
+ "Trap": {
+  "Trap": [
+   "a",
+   "b"
+  ]
+ },
+ "Travel": {
+  "Direction": [
+   "a",
+   "b"
+  ],
+  "Mode_of_transportation": [
+   "a",
+   "b"
+  ]
+ },
+ "Traversing": {
+  "Path": [
+   "a",
+   "b"
+  ]
+ },
+ "Treating_and_mistreating": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Trendiness": {
+  "Behavior": [
+   "a",
+   "b"
+  ]
+ },
+ "Trial": {
+  "Charges": [
+   "a",
+   "b"
+  ]
+ },
+ "Triggering": {
+  "Cause": [
+   "a",
+   "b"
+  ]
+ },
+ "Trust": {
+  "Expressor": [
+   "a",
+   "b"
+  ],
+  "Information": [
+   "a",
+   "b"
+  ]
+ },
+ "Try_defendant": {
+  "Governing_authority": [
+   "a",
+   "b"
+  ]
+ },
+ "Trying_out": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Turning_out": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Type": {
+  "Subtype": [
+   "a",
+   "b"
+  ]
+ },
+ "Typicality": {
+  "State_of_affairs": [
+   "a",
+   "b"
+  ]
+ },
+ "Unattributed_information": {
+  "Reported_fact": [
+   "a",
+   "b"
+  ]
+ },
+ "Undergo_change": {
+  "Attribute": [
+   "a",
+   "b"
+  ],
+  "Value_range": [
+   "a",
+   "b"
+  ]
+ },
+ "Undergo_transformation": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Undergoing": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Undergoing_scenario": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Undressing": {
+  "Wearer": [
+   "a",
+   "b"
+  ]
+ },
+ "Unemployment_rate": {
+  "Individuals": [
+   "a",
+   "b"
+  ]
+ },
+ "Use_firearm": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Use_vehicle": {
+  "Theme": [
+   "a",
+   "b"
+  ]
+ },
+ "Used_up": {
+  "Resource": [
+   "a",
+   "b"
+  ]
+ },
+ "Usefulness": {
+  "Entity": [
+   "a",
+   "b"
+  ]
+ },
+ "Using": {
+  "Purpose": [
+   "a",
+   "b"
+  ]
+ },
+ "Using_resource": {
+  "Means": [
+   "a",
+   "b"
+  ],
+  "Resource": [
+   "a",
+   "b"
+  ]
+ },
+ "Vehicle": {
+  "Descriptor": [
+   "a",
+   "b"
+  ]
+ },
+ "Vehicle_departure_initial_stage": {
+  "Vehicle": [
+   "a",
+   "b"
+  ]
+ },
+ "Vehicle_landing": {
+  "Vehicle": [
+   "a",
+   "b"
+  ]
+ },
+ "Vehicle_subpart": {
+  "Part": [
+   "a",
+   "b"
+  ]
+ },
+ "Verdict": {
+  "Charges": [
+   "a",
+   "b"
+  ]
+ },
+ "Verification": {
+  "Medium": [
+   "a",
+   "b"
+  ]
+ },
+ "Version_sequence": {
+  "Item": [
+   "a",
+   "b"
+  ]
+ },
+ "Victim_operated_IED": {
+  "Bomb": [
+   "a",
+   "b"
+  ]
+ },
+ "Violence": {
+  "Aggressor": [
+   "a",
+   "b"
+  ]
+ },
+ "Visit_host": {
+  "Host_location": [
+   "a",
+   "b"
+  ]
+ },
+ "Visit_host_arrival": {
+  "Host_location": [
+   "a",
+   "b"
+  ]
+ },
+ "Visit_host_departure": {
+  "Host_location": [
+   "a",
+   "b"
+  ]
+ },
+ "Visit_host_stay": {
+  "Host_location": [
+   "a",
+   "b"
+  ]
+ },
+ "Visiting": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Visiting_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Visiting_scenario_arrival": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Visiting_scenario_departing": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Visiting_scenario_stay": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Visitor_and_host": {
+  "Visitor": [
+   "a",
+   "b"
+  ]
+ },
+ "Visitor_arrival": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Visitor_departure": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Visitor_scenario": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Vocalizations": {
+  "Sound_source": [
+   "a",
+   "b"
+  ]
+ },
+ "Volubility": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Wagering": {
+  "Gambler": [
+   "a",
+   "b"
+  ]
+ },
+ "Waiting": {
+  "Protagonist": [
+   "a",
+   "b"
+  ]
+ },
+ "Waking_up": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Want_suspect": {
+  "Suspect": [
+   "a",
+   "b"
+  ]
+ },
+ "Warning": {
+  "Speaker": [
+   "a",
+   "b"
+  ]
+ },
+ "Waver_between_options": {
+  "Options": [
+   "a",
+   "b"
+  ]
+ },
+ "Wealthiness": {
+  "Institution": [
+   "a",
+   "b"
+  ]
+ },
+ "Weapon": {
+  "Weapon": [
+   "a",
+   "b"
+  ]
+ },
+ "Wearing": {
+  "Wearer": [
+   "a",
+   "b"
+  ]
+ },
+ "Weather": {
+  "Place": [
+   "a",
+   "b"
+  ]
+ },
+ "Wholes_and_parts": {
+  "Whole": [
+   "a",
+   "b"
+  ]
+ },
+ "Willingness": {
+  "Activity": [
+   "a",
+   "b"
+  ]
+ },
+ "Win_prize": {
+  "Competitor": [
+   "a",
+   "b"
+  ]
+ },
+ "Withdraw_from_participation": {
+  "Participant": [
+   "a",
+   "b"
+  ]
+ },
+ "Within_distance": {
+  "Ground": [
+   "a",
+   "b"
+  ]
+ },
+ "Word_relations": {
+  "Sign_1": [
+   "a",
+   "b"
+  ],
+  "Sign_2": [
+   "a",
+   "b"
+  ]
+ },
+ "Work": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ },
+ "Working_a_post": {
+  "Agent": [
+   "a",
+   "b"
+  ]
+ }
+}

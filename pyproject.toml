@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "framenet-schemas"
+version = "0.1.0"
+description = "FrameNet 1.7 JSON Schemas and Pydantic models. Unofficial. Not affiliated with or endorsed by the FrameNet project at ICSI Berkeley."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2.11,<3"]
+license = "MIT AND CC-BY-4.0 AND CC-BY-3.0"
+license-files = ["LICENSE", "ATTRIBUTION.md"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "jsonschema>=4.22"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/framenet_schemas"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "extract.py", "generate.py", "index.d.ts", "index.cjs", "package.json", "package-lock.json", "CHANGELOG.md", "README.md", "LICENSE", "ATTRIBUTION.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+extend-exclude = ["src/framenet_schemas/models.py"]
